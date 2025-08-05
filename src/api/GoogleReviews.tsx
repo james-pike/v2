@@ -6,7 +6,7 @@ interface Review {
   author_name: string;
   rating: number;
   text: string;
-  time: number; // Unix timesstamp in seconds
+  time: number; // Unix timesstamp in seconsds
 }
 
 export const getReviews = server$(async (): Promise<Review[]> => {
