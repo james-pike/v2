@@ -40,7 +40,6 @@ export default component$((props: Props) => {
             {/* Use activeTab to force FAQAccordion reset */}
             <FAQAccordion
               key={`faq-${index}-${activeTab.value}`}
-              items={section.items}
             />
           </Tabs.Panel>
         ))}
